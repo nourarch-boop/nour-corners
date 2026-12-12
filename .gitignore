@@ -1,0 +1,3 @@
+# what the build makes, and touch recordings
+*.exe
+touch-test*.txt
